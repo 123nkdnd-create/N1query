@@ -1,0 +1,22 @@
+node_modules/
+**/node_modules/
+venv/
+**/venv/
+.venv/
+**/.venv/
+dist/
+**/dist/
+build/
+**/build/
+*.local
+*.log
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
