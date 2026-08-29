@@ -1,0 +1,86 @@
+{
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "query completed": {
+                    "path": "::query completed",
+                    "id": "b1a772bd7faf25564fffd5850958248f",
+                    "passes": 3112,
+                    "fails": 3479,
+                    "name": "query completed"
+                }
+            }
+    },
+    "metrics": {
+        "iteration_duration": {
+            "avg": 486.1933172512527,
+            "min": 4.914,
+            "med": 297.9369,
+            "max": 16943.9161,
+            "p(90)": 389.22728000000006,
+            "p(95)": 488.0110600000001
+        },
+        "data_sent": {
+            "count": 0,
+            "rate": 0
+        },
+        "data_received": {
+            "count": 0,
+            "rate": 0
+        },
+        "queries_total": {
+            "rate": 328.99750954725465,
+            "count": 6591
+        },
+        "iterations": {
+            "rate": 69.73289650091257,
+            "count": 1397
+        },
+        "vus": {
+            "value": 14,
+            "min": 14,
+            "max": 100
+        },
+        "n1_injections": {
+            "count": 98,
+            "rate": 4.891785151817775
+        },
+        "query_errors": {
+            "fails": 3112,
+            "passes": 3479,
+            "thresholds": {
+                "rate<0.05": true
+            },
+            "value": 0.5278409952966165
+        },
+        "n1_alerts_observed": {
+            "passes": 0,
+            "fails": 21,
+            "value": 0
+        },
+        "checks": {
+            "passes": 3112,
+            "fails": 3479,
+            "value": 0.4721590047033834
+        },
+        "vus_max": {
+            "value": 100,
+            "min": 100,
+            "max": 100
+        },
+        "query_latency": {
+            "med": 268,
+            "max": 688,
+            "p(90)": 442,
+            "p(95)": 486,
+            "avg": 237.04870277651344,
+            "min": 3,
+            "thresholds": {
+                "p(95)<1000": false
+            }
+        }
+    }
+}

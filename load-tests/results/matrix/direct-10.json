@@ -1,0 +1,86 @@
+{
+    "metrics": {
+        "query_errors": {
+            "fails": 4077,
+            "passes": 0,
+            "thresholds": {
+                "rate<0.05": false
+            },
+            "value": 0
+        },
+        "checks": {
+            "passes": 4077,
+            "fails": 0,
+            "value": 1
+        },
+        "vus_max": {
+            "value": 10,
+            "min": 10,
+            "max": 10
+        },
+        "n1_injections": {
+            "count": 34,
+            "rate": 1.8586682544650006
+        },
+        "data_sent": {
+            "count": 0,
+            "rate": 0
+        },
+        "query_latency": {
+            "avg": 31.337503065979888,
+            "min": 11,
+            "med": 31,
+            "max": 109,
+            "p(90)": 44,
+            "p(95)": 49,
+            "thresholds": {
+                "p(95)<1000": false
+            }
+        },
+        "iteration_duration": {
+            "med": 33.1469,
+            "max": 3904.9809,
+            "p(90)": 50.6268,
+            "p(95)": 68.8531,
+            "avg": 180.59548312236294,
+            "min": 12.1074
+        },
+        "iterations": {
+            "count": 711,
+            "rate": 38.86803320366516
+        },
+        "data_received": {
+            "count": 0,
+            "rate": 0
+        },
+        "queries_total": {
+            "count": 4077,
+            "rate": 222.87619039570023
+        },
+        "vus": {
+            "value": 1,
+            "min": 1,
+            "max": 10
+        },
+        "n1_alerts_observed": {
+            "passes": 0,
+            "fails": 34,
+            "value": 0
+        }
+    },
+    "root_group": {
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "query completed": {
+                    "name": "query completed",
+                    "path": "::query completed",
+                    "id": "b1a772bd7faf25564fffd5850958248f",
+                    "passes": 4077,
+                    "fails": 0
+                }
+            },
+        "name": ""
+    }
+}

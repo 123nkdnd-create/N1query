@@ -1,0 +1,90 @@
+{
+    "metrics": {
+        "checks": {
+            "fails": 0,
+            "passes": 90915,
+            "value": 1
+        },
+        "iteration_duration": {
+            "p(99)": 912.7477599999996,
+            "avg": 30.789303652914192,
+            "min": 0.7487,
+            "med": 9.9961,
+            "max": 1157.5142,
+            "p(50)": 9.9961,
+            "p(90)": 21.94610000000001,
+            "p(95)": 28.082519999999956
+        },
+        "iterations": {
+            "count": 25377,
+            "rate": 1809.7237985090592
+        },
+        "vus": {
+            "max": 100,
+            "value": 2,
+            "min": 2
+        },
+        "vus_max": {
+            "value": 100,
+            "min": 100,
+            "max": 100
+        },
+        "n1_injections": {
+            "count": 662,
+            "rate": 47.2095659302911
+        },
+        "data_received": {
+            "count": 0,
+            "rate": 0
+        },
+        "queries_total": {
+            "rate": 6483.470825607878,
+            "count": 90915
+        },
+        "query_errors": {
+            "passes": 0,
+            "fails": 90915,
+            "thresholds": {
+                "rate<0.05": false
+            },
+            "value": 0
+        },
+        "n1_alerts_observed": {
+            "fails": 662,
+            "passes": 0,
+            "value": 0
+        },
+        "query_latency": {
+            "min": 0,
+            "med": 7,
+            "max": 107,
+            "p(50)": 7,
+            "p(90)": 16,
+            "p(95)": 19,
+            "p(99)": 27,
+            "avg": 8.472045317054391,
+            "thresholds": {
+                "p(95)<1000": false
+            }
+        },
+        "data_sent": {
+            "count": 0,
+            "rate": 0
+        }
+    },
+    "root_group": {
+        "groups": {},
+        "checks": {
+                "query completed": {
+                    "name": "query completed",
+                    "path": "::query completed",
+                    "id": "b1a772bd7faf25564fffd5850958248f",
+                    "passes": 90915,
+                    "fails": 0
+                }
+            },
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e"
+    }
+}

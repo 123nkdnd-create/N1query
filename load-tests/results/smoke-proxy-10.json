@@ -1,0 +1,159 @@
+{
+    "metrics": {
+        "http_req_connecting": {
+            "avg": 0.03708409090909091,
+            "min": 0,
+            "med": 0,
+            "max": 0.7539,
+            "p(90)": 0,
+            "p(95)": 0.4023
+        },
+        "http_req_receiving": {
+            "p(95)": 0.5510149999999999,
+            "avg": 0.07218750000000002,
+            "min": 0,
+            "med": 0,
+            "max": 1.0015,
+            "p(90)": 0.4354299999999996
+        },
+        "http_reqs": {
+            "count": 88,
+            "rate": 4.679643018962786
+        },
+        "vus_max": {
+            "max": 10,
+            "value": 10,
+            "min": 10
+        },
+        "n1_injections": {
+            "count": 26,
+            "rate": 1.3826218010571867
+        },
+        "vus": {
+            "max": 10,
+            "value": 2,
+            "min": 2
+        },
+        "checks": {
+            "passes": 3051,
+            "fails": 0,
+            "value": 1
+        },
+        "http_req_waiting": {
+            "avg": 11.030570454545458,
+            "min": 4.0059,
+            "med": 6.18045,
+            "max": 76.9054,
+            "p(90)": 25.321279999999984,
+            "p(95)": 41.511389999999984
+        },
+        "n1_alerts_observed": {
+            "fails": 15,
+            "passes": 10,
+            "value": 0.4
+        },
+        "http_req_tls_handshaking": {
+            "p(95)": 0,
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0
+        },
+        "http_req_sending": {
+            "med": 0,
+            "max": 0.578,
+            "p(90)": 0,
+            "p(95)": 0.34786999999999607,
+            "avg": 0.031103409090909088,
+            "min": 0
+        },
+        "queries_total": {
+            "count": 3051,
+            "rate": 162.24535057790294
+        },
+        "iteration_duration": {
+            "avg": 278.9615298319328,
+            "min": 14.9251,
+            "med": 42.38135,
+            "max": 5482.1046,
+            "p(90)": 66.66695,
+            "p(95)": 2613.7588
+        },
+        "http_req_blocked": {
+            "avg": 0.07635340909090908,
+            "min": 0,
+            "med": 0,
+            "max": 1.8018,
+            "p(90)": 0,
+            "p(95)": 0.7034299999999988
+        },
+        "query_errors": {
+            "passes": 0,
+            "fails": 3051,
+            "thresholds": {
+                "rate<0.05": false
+            },
+            "value": 0
+        },
+        "data_sent": {
+            "rate": 374.37144151702284,
+            "count": 7040
+        },
+        "http_req_duration{expected_response:true}": {
+            "avg": 11.133861363636367,
+            "min": 4.0059,
+            "med": 6.30185,
+            "max": 76.9054,
+            "p(90)": 25.321279999999984,
+            "p(95)": 41.514054999999985
+        },
+        "data_received": {
+            "count": 53768,
+            "rate": 2859.261884586262
+        },
+        "query_latency": {
+            "max": 126,
+            "p(90)": 59,
+            "p(95)": 64,
+            "avg": 42.15699770567027,
+            "min": 15,
+            "med": 43,
+            "thresholds": {
+                "p(95)<1000": false
+            }
+        },
+        "iterations": {
+            "count": 476,
+            "rate": 25.31261451166234
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 88,
+            "value": 0
+        },
+        "http_req_duration": {
+            "p(95)": 41.514054999999985,
+            "avg": 11.133861363636367,
+            "min": 4.0059,
+            "med": 6.30185,
+            "max": 76.9054,
+            "p(90)": 25.321279999999984
+        }
+    },
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "query completed": {
+                    "id": "b1a772bd7faf25564fffd5850958248f",
+                    "passes": 3051,
+                    "fails": 0,
+                    "name": "query completed",
+                    "path": "::query completed"
+                }
+            }
+    }
+}

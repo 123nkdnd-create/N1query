@@ -1,0 +1,86 @@
+{
+    "metrics": {
+        "vus": {
+            "value": 26,
+            "min": 24,
+            "max": 50
+        },
+        "n1_alerts_observed": {
+            "fails": 23,
+            "passes": 0,
+            "value": 0
+        },
+        "query_latency": {
+            "max": 524,
+            "p(90)": 231,
+            "p(95)": 266,
+            "avg": 148.65758600119307,
+            "min": 13,
+            "med": 143,
+            "thresholds": {
+                "p(95)<1000": false
+            }
+        },
+        "data_sent": {
+            "count": 0,
+            "rate": 0
+        },
+        "queries_total": {
+            "count": 5029,
+            "rate": 281.74298772712643
+        },
+        "iteration_duration": {
+            "avg": 488.91779957983215,
+            "min": 12.6565,
+            "med": 173.4817,
+            "max": 14337.4354,
+            "p(90)": 285.77814,
+            "p(95)": 332.2866149999999
+        },
+        "n1_injections": {
+            "count": 50,
+            "rate": 2.801183015779742
+        },
+        "query_errors": {
+            "passes": 0,
+            "fails": 5029,
+            "thresholds": {
+                "rate<0.05": false
+            },
+            "value": 0
+        },
+        "vus_max": {
+            "value": 50,
+            "min": 50,
+            "max": 50
+        },
+        "data_received": {
+            "count": 0,
+            "rate": 0
+        },
+        "checks": {
+            "passes": 5029,
+            "fails": 0,
+            "value": 1
+        },
+        "iterations": {
+            "count": 952,
+            "rate": 53.33452462044629
+        }
+    },
+    "root_group": {
+        "groups": {},
+        "checks": {
+                "query completed": {
+                    "name": "query completed",
+                    "path": "::query completed",
+                    "id": "b1a772bd7faf25564fffd5850958248f",
+                    "passes": 5029,
+                    "fails": 0
+                }
+            },
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e"
+    }
+}

@@ -6,6 +6,10 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 
+app.get('/healthz', (req, res) => {
+    res.sendStatus(mongoose.connection.readyState === 1 ? 200 : 503);
+});
+
 const MONGO_URI = process.env.MONGO_URI;
 if (!MONGO_URI) {
     throw new Error('MONGO_URI environment variable is required');
@@ -16,7 +20,14 @@ mongoose.connect(MONGO_URI)
 
 const AlertSchema = new mongoose.Schema({
     query_structure: String,
-    timestamp: Date
+    timestamp: Date,
+    reason: String,
+    observed_count: Number,
+    baseline_mean: Number,
+    baseline_stddev: Number,
+    baseline_samples: Number,
+    threshold: Number,
+    deviation_score: Number
 });
 const Alert = mongoose.model('Alert', AlertSchema);
 

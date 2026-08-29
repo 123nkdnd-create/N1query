@@ -1,0 +1,90 @@
+{
+    "metrics": {
+        "data_received": {
+            "count": 0,
+            "rate": 0
+        },
+        "queries_total": {
+            "count": 33448,
+            "rate": 2354.2203192947204
+        },
+        "checks": {
+            "passes": 33448,
+            "fails": 0,
+            "value": 1
+        },
+        "n1_injections": {
+            "rate": 17.033045840388734,
+            "count": 242
+        },
+        "iteration_duration": {
+            "avg": 8.381168735511057,
+            "min": 0.519,
+            "med": 2.83385,
+            "max": 326.1463,
+            "p(50)": 2.83385,
+            "p(90)": 4.348800000000001,
+            "p(95)": 4.9038,
+            "p(99)": 219.02789
+        },
+        "iterations": {
+            "count": 9490,
+            "rate": 667.9487810962358
+        },
+        "query_errors": {
+            "passes": 0,
+            "fails": 33448,
+            "thresholds": {
+                "rate<0.05": false
+            },
+            "value": 0
+        },
+        "query_latency": {
+            "med": 2,
+            "max": 24,
+            "p(50)": 2,
+            "p(90)": 3,
+            "p(95)": 4,
+            "p(99)": 5,
+            "avg": 2.2598660607510164,
+            "min": 0,
+            "thresholds": {
+                "p(95)<1000": false
+            }
+        },
+        "vus": {
+            "value": 1,
+            "min": 1,
+            "max": 10
+        },
+        "vus_max": {
+            "value": 10,
+            "min": 10,
+            "max": 10
+        },
+        "n1_alerts_observed": {
+            "fails": 242,
+            "passes": 0,
+            "value": 0
+        },
+        "data_sent": {
+            "count": 0,
+            "rate": 0
+        }
+    },
+    "root_group": {
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "query completed": {
+                    "name": "query completed",
+                    "path": "::query completed",
+                    "id": "b1a772bd7faf25564fffd5850958248f",
+                    "passes": 33448,
+                    "fails": 0
+                }
+            },
+        "name": "",
+        "path": ""
+    }
+}

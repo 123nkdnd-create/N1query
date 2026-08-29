@@ -10,6 +10,8 @@ build/
 **/build/
 *.local
 *.log
+k6-sql
+k6-sql.exe
 .env
 .env.*
 !.env.example
