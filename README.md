@@ -1,12 +1,12 @@
-# WireGO
+# QuerySentinel
 
 [![CI](https://github.com/123nkdnd-create/N1query/actions/workflows/ci.yml/badge.svg)](https://github.com/123nkdnd-create/N1query/actions/workflows/ci.yml)
 
-WireGO is a PostgreSQL wire-protocol proxy that detects anomalous query-pattern traffic with a per-pattern adaptive baseline. It sits in front of PostgreSQL, inspects raw `Q` and `P` messages, normalizes query patterns, and triggers telemetry when an adaptive threshold suggests a real N+1 cascade rather than ordinary traffic variance.
+QuerySentinel is a PostgreSQL wire-protocol proxy that detects anomalous query-pattern traffic with a per-pattern adaptive baseline. It sits in front of PostgreSQL, inspects raw `Q` and `P` messages, normalizes query patterns, and triggers telemetry when an adaptive threshold suggests a real N+1 cascade rather than ordinary traffic variance.
 
 ## System overview
 
-Modern ORMs often generate repeated, parameterized queries that look harmless individually but create a burst pattern when serialized by an application loop. WireGO acts as a transparent guardrail by normalizing query signatures and tracking a rolling baseline for each pattern.
+Modern ORMs often generate repeated, parameterized queries that look harmless individually but create a burst pattern when serialized by an application loop. QuerySentinel acts as a transparent guardrail by normalizing query signatures and tracking a rolling baseline for each pattern.
 
 The proxy forwards traffic while it inspects PostgreSQL query messages. Redis stores the current one-second bucket and each normalized pattern's EWMA baseline. MongoDB stores alert history and the Node.js telemetry service exposes the dashboard API. The React dashboard visualizes the current detector state, threshold, confidence, and human-readable reasoning.
 
@@ -14,7 +14,7 @@ The proxy forwards traffic while it inspects PostgreSQL query messages. Redis st
 
 ```mermaid
 flowchart LR
-    Client[PostgreSQL client] -->|5432| Proxy[Go WireGO proxy]
+    Client[PostgreSQL client] -->|5432| Proxy[Go QuerySentinel proxy]
     Proxy -->|PostgreSQL wire protocol| Postgres[(PostgreSQL demo instance)]
     Proxy -->|EWMA state and atomic detection| Redis[(Redis)]
     Proxy -->|Anomaly alert with reasoning| Telemetry[Node.js telemetry API]
@@ -35,7 +35,7 @@ The stack is intentionally split into independent services:
 
 Static rules like "more than 20 identical queries in one second" are easy to explain, but they do not adapt to each workload. A naturally noisy endpoint can trigger false positives while a low-volume but dangerous pattern may remain hidden.
 
-WireGO learns each normalized query pattern's own baseline from completed one-second buckets. It maintains an exponentially weighted moving average and variance, then compares the current bucket with an adaptive threshold built from both baseline level and deviation. Cold-start buckets are observed without alerting until enough history exists, and each alert includes the observed count, baseline mean, standard deviation, sample count, threshold, deviation score, and an explanation.
+QuerySentinel learns each normalized query pattern's own baseline from completed one-second buckets. It maintains an exponentially weighted moving average and variance, then compares the current bucket with an adaptive threshold built from both baseline level and deviation. Cold-start buckets are observed without alerting until enough history exists, and each alert includes the observed count, baseline mean, standard deviation, sample count, threshold, deviation score, and an explanation.
 
 ## Performance and deployment goals
 
@@ -65,7 +65,7 @@ Services and local endpoints:
 | Service | Endpoint |
 | --- | --- |
 | Dashboard | http://localhost:8080 |
-| WireGO proxy | localhost:5432 |
+| QuerySentinel proxy | localhost:5432 |
 | Demo PostgreSQL | localhost:55432 |
 | Telemetry API | Internal Compose service on telemetry:5000 |
 

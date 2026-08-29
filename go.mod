@@ -1,4 +1,4 @@
-module wirego-proxy
+module querysentinel
 
 go 1.27.0
 
